@@ -62,7 +62,7 @@ add(f'<line x1="580" y1="{yl-9}" x2="795" y2="{yl-9}" stroke="{CLAY}" stroke-wid
 add(f'<rect x="285" y="{yl-36}" width="280" height="54" rx="27" fill="{CLAY}"/>')
 add(f'<text x="{W/2}" y="{yl}" class="lbl">GCIG IN ACTION</text>')
 add('<defs>' + ''.join(f'<clipPath id="t{i}"><rect x="{55+i*250}" y="1222" width="240" height="270" rx="14"/></clipPath>' for i in range(3)) + '</defs>')
-for i, f in enumerate(('trike', 'gift', 'meal')):
+for i, f in enumerate(('crutches', 'gift', 'meal')):
     add(f'<image href="photos/{f}.jpg" x="{55+i*250}" y="1222" width="240" height="270" '
         f'preserveAspectRatio="xMidYMid slice" clip-path="url(#t{i})"/>')
     add(f'<rect x="{55+i*250}" y="1222" width="240" height="270" rx="14" fill="none" stroke="{PAPER}" stroke-width="3"/>')

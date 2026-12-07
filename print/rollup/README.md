@@ -6,7 +6,7 @@ contact band at the bottom. Brand and logo are shared with `../teardrop/`.
 
 ## Files
 - `GCIG-rollup-banner-850x2000mm.pdf`: print file, 856 x 2006 mm (850 x 2000 plus 3 mm bleed all
-  round). Text, logo, icons and shapes are vector; the three photos are embedded at 120-163 dpi.
+  round). Text, logo, icons and shapes are vector; the three photos are embedded at 163 dpi.
 - `banner.png`: 3424 x 8024 (~102 dpi at full size) for printers that want an image.
 - `GCIG-rollup-mockup.jpg`: the banner on a stand, for the client to approve.
 - `build.py` writes `banner.html`; `crop_photos.py` writes `photos/`; `mockup.html` frames `banner.png`.
@@ -14,8 +14,11 @@ contact band at the bottom. Brand and logo are shared with `../teardrop/`.
 
 ## Content (all from gcigkenya.org)
 Programme names are the site's six programme areas; "Core focus" is the site's own label on
-Disability inclusion. Photos are real GCIG photos (site gallery g13, g02, g08), cropped from the
-full-size originals in `images/`, never retouched.
+Disability inclusion. Photos are real GCIG photos (site gallery g04, g02, g08), cropped from the
+full-size originals in `images/`, never retouched. The first version used g13 (young man on a
+hand-cranked wheelchair); it is a soft Facebook copy that looked smoothed up close, so on
+2026-12-07 it was swapped for g04 (members with a walking stick and crutches at a meeting),
+which holds up at full size. If GCIG sends the phone original of g13, it can go back in.
 
 ## Print zones
 Units in `build.py` are millimetres. Nothing sits in the top 30 mm (rail) or the bottom 100 mm

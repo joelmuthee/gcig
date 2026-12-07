@@ -3,7 +3,7 @@ focus = vertical centre of the crop as a fraction of image height."""
 from PIL import Image, ImageOps
 SRC = '../../images/'
 TILES = [  # (output, original, focus_y)
-    ('trike.jpg', '480279217_122144632340574271_1207550511570298725_n.jpg', 0.49),
+    ('crutches.jpg', '480970621_122144633516574271_2450036434602155641_n.jpg', 0.55),
     ('gift.jpg',  '480511107_122144633570574271_668595414238412392_n.jpg', 0.45),
     ('meal.jpg',  '509592427_122165440988574271_6802863348924113043_n.jpg', 0.50),
 ]
